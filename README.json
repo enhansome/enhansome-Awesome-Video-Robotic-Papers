@@ -230,7 +230,7 @@
                 "open_issues": 118,
                 "owner": "openvla",
                 "repo": "openvla",
-                "stars": 7370,
+                "stars": 7371,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:15:17.993Z"
@@ -458,11 +458,11 @@
                 "id": 707547956,
                 "language": "Jupyter Notebook",
                 "license": "Apache-2.0",
-                "last_commit": "2025-11-05T23:45:27Z",
+                "last_commit": "2026-12-03T00:33:34Z",
                 "open_issues": 57,
                 "owner": "google-deepmind",
                 "repo": "open_x_embodiment",
-                "stars": 2109,
+                "stars": 2111,
                 "topics": []
               },
               "first_seen": "2026-08-28T15:15:17.993Z"
@@ -645,7 +645,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T20:49:25.090Z",
+    "last_updated": "2026-12-03T01:58:46.211Z",
     "original_repository_info": {
       "archived": false,
       "description": "This repository compiles a list of papers related to the application of video technology in the field of robotics! Star⭐ the repo and follow me if you like what you see🤩.",
